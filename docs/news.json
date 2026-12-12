@@ -1,41 +1,48 @@
 {
-  "updatedAt": "2026-12-11T20:23:41.574728+09:00",
+  "updatedAt": "2026-12-12T20:42:59.510049+09:00",
   "domestic": [],
   "world": [
     {
-      "title": "Historic Wilmington library pushes back on Biden Presidential Center plan, asks officials to find another site",
-      "url": "https://www.cbsnews.com/philadelphia/news/wilmington-institute-free-library-biden-center-pushback/",
-      "source": "CBS News",
-      "publishedAt": "2026-12-10T11:55:27Z",
-      "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/05/eabd1fe6-ee47-4acf-8411-40c4cae60d07/thumbnail/1200x630g2/708df9eca8c5cf13afb5d632a43305d5/ap24228784786041.jpg"
+      "title": "Mike Vrabel not happy with Patriots’ run game in loss to Vikings",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-not-happy-with-patriots-run-game-in-loss-to-vikings",
+      "source": "NBCSports.com",
+      "publishedAt": "2026-12-11T09:22:23Z",
+      "image": "https://nbcsports.brightspotcdn.com/dims4/default/bf0d2cc/2147483647/strip/true/crop/3000x1688+0+156/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F33%2Fcb46b65046418875f59845febf31%2F2309294354.jpg"
     },
     {
-      "title": "Stock Market Today: Stock Futures Fall After Data-Center Firm Flags Financing Holdup",
-      "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026",
-      "source": "The Wall Street Journal",
-      "publishedAt": "2026-12-10T11:31:00Z",
-      "image": "https://images.wsj.net/im-937522/social"
+      "title": "Travel documents of Harry and Meghan, Sam Altman and Bill Gates exposed in data breach",
+      "url": "https://www.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk",
+      "source": "CNN",
+      "publishedAt": "2026-12-11T08:20:03Z",
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2303985600.jpg?c=16x9&q=w_800,c_fill"
     },
     {
-      "title": "Inflation report will land a day after Fed hikes rates",
-      "url": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id\\\\u003d138783443",
-      "source": "Abcnews.com",
-      "publishedAt": "2026-12-10T10:22:28Z",
-      "image": null
+      "title": "Democrats pull unusual move to get farm bill to House floor",
+      "url": "https://www.washingtonpost.com/politics/2026/12/10/democrats-pull-unusual-move-get-farm-bill-house-floor/",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-11T07:15:00Z",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FEJKSOJQLDQI6VACUFCNO63RYUM.jpg&w=1200"
     },
     {
-      "title": "Nvidia finally releases Reflex 2 to reduce latency on all GeForce RTX GPUs",
-      "url": "https://www.theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals",
-      "source": "The Verge",
-      "publishedAt": "2026-12-10T10:00:39Z",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25728971/STK083_NVIDIA_2_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      "title": "Here's Every Announcement From The Game Awards 2026, From BioShock Memento Mori To New Armored Core And More",
+      "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/heres-every-announcement-from-the-game-awards-2026-from-bioshock",
+      "source": "Gameinformer.com",
+      "publishedAt": "2026-12-11T06:35:00Z",
+      "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/10/9a2b4ae3/Injustice%203%20_%20Official%20Reveal%20Trailer%201.jpg.webp"
     },
     {
-      "title": "Putin boasts of nuclear might and Ukraine advances at annual press conference",
-      "url": "https://www.nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650",
-      "source": "NBC News",
-      "publishedAt": "2026-12-10T09:58:00Z",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261210-putin-presser-mb-1139-02e8b2.jpg"
+      "title": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’",
+      "url": "https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/",
+      "source": "Variety",
+      "publishedAt": "2026-12-11T05:53:00Z",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Game-Awards-Jake-Strasser.png?w=1000&h=563&crop=1"
+    },
+    {
+      "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+      "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+      "source": "Axios",
+      "publishedAt": "2026-12-11T05:41:45Z",
+      "image": "https://images.axios.com/7r2l7yro0P7zHOWxc-2_XWDAVxQ=/0x159:6501x3816/1366x768/2026/12/10/1796929884295.jpg"
     }
   ]
 }

@@ -1,34 +1,41 @@
 {
-  "updatedAt": "2026-12-13T18:26:31.199587+09:00",
+  "updatedAt": "2026-12-14T18:50:57.380620+09:00",
   "domestic": [],
   "world": [
     {
-      "title": "Anthony Joshua beats rival Tyson Fury in lackluster bout to become 3-time heavyweight champion",
-      "url": "https://apnews.com/article/tyson-fury-aj-anthony-joshua-04709e2577c68fd4d919b181e779a864",
+      "title": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest",
+      "url": "https://apnews.com/article/japan-monarchy-emperor-aiko-takaichi-politics-right-wing-e02aef112dd236c4657c0aee72beb908",
       "source": "Associated Press",
-      "publishedAt": "2026-12-12T06:09:00Z",
-      "image": "https://dims.apnews.com/dims4/default/7631b35/2147483647/strip/true/crop/4017x2678+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F08%2Ff4%2F90a5f5607bb47aedcb9dc0ee9dbf%2Ffe3e9514a3454723a187e0290e77ae56"
+      "publishedAt": "2026-12-13T08:07:00Z",
+      "image": "https://dims.apnews.com/dims4/default/11ff1eb/2147483647/strip/true/crop/8093x5395+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F31%2F99%2Ffa96d4111726745951b96c5fafc6%2Fafc5478687444a8bb1d7109a29251ff8"
     },
     {
-      "title": "Horoscope for Saturday, December 12, 2026",
-      "url": "https://chicago.suntimes.com/horoscopes/2026/12/12/horoscopes-today-saturday-december-12-2026",
-      "source": "Suntimes.com",
-      "publishedAt": "2026-12-12T06:01:00Z",
-      "image": "https://cst.brightspotcdn.com/dims4/default/2145dbd/2147483647/strip/true/crop/870x497+0+67/resize/1461x834!/quality/90/?url=https%3A%2F%2Fchorus-production-cst-web.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2Ffd%2F790f04b15195427014757adc0272%2Fgeorgia-nicols.jpg"
+      "title": "Judge orders Trump admin to resume operation of East Potomac golf course",
+      "url": "https://www.politico.com/news/2026/12/13/east-potomac-golf-course-ruling",
+      "source": "Politico",
+      "publishedAt": "2026-12-13T06:33:00Z",
+      "image": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F2b%2Fdbb4464f52403b%2F9d7e4a7e51c9bf4c-8640x5760.jpg"
     },
     {
-      "title": "A pro-business mayor is shaking up France’s presidential race",
-      "url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-12T06:00:01Z",
-      "image": "https://image.cnbcfm.com/api/v1/image/108568981-1796986865136-gettyimages-2307234912-AFP_D97R9ZQ.jpeg?v=1796986888&w=1920&h=1080"
+      "title": "Paul George shines for Celtics",
+      "url": "https://www.nba.com/news/takeaways-celtics-spurs-emirates-nba-cup-championship",
+      "source": "Heat.com",
+      "publishedAt": "2026-12-13T06:26:47Z",
+      "image": "https://cdn.nba.com/manage/2026/12/george-spurs-121126-1.jpg"
     },
     {
-      "title": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
-      "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e",
-      "source": "The Wall Street Journal",
-      "publishedAt": "2026-12-12T04:40:15Z",
-      "image": "https://images.wsj.net/im-99603823/social"
+      "title": "Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue",
+      "url": "http://www.hollywoodreporter.com/tv/tv-news/robert-de-niro-snl-method-acting-monologue-slayyyter-1236775477/",
+      "source": "Hollywood Reporter",
+      "publishedAt": "2026-12-13T06:17:54Z",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-8.42.52-PM-e1797137035120.png?w=1440&h=810&crop=1"
+    },
+    {
+      "title": "S.F. woman fatally shot by off-duty federal officer identified as Lowell educator, mom of teens",
+      "url": "https://www.sfchronicle.com/bayarea/article/woman-killed-by-off-duty-customs-agent-identified-22578170.php",
+      "source": "San Francisco Chronicle",
+      "publishedAt": "2026-12-13T06:01:06Z",
+      "image": "https://s.hdnux.com/photos/01/70/14/66/31509940/3/rawImage.jpg"
     }
   ]
 }

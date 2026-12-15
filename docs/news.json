@@ -1,41 +1,34 @@
 {
-  "updatedAt": "2026-12-14T18:50:57.380620+09:00",
+  "updatedAt": "2026-12-16T00:55:31.594962+09:00",
   "domestic": [],
   "world": [
     {
-      "title": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest",
-      "url": "https://apnews.com/article/japan-monarchy-emperor-aiko-takaichi-politics-right-wing-e02aef112dd236c4657c0aee72beb908",
-      "source": "Associated Press",
-      "publishedAt": "2026-12-13T08:07:00Z",
-      "image": "https://dims.apnews.com/dims4/default/11ff1eb/2147483647/strip/true/crop/8093x5395+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F31%2F99%2Ffa96d4111726745951b96c5fafc6%2Fafc5478687444a8bb1d7109a29251ff8"
+      "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
+      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-14T15:33:45Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1ff76c88-1797257068.jpg?resize=1920%2C1440"
     },
     {
-      "title": "Judge orders Trump admin to resume operation of East Potomac golf course",
-      "url": "https://www.politico.com/news/2026/12/13/east-potomac-golf-course-ruling",
-      "source": "Politico",
-      "publishedAt": "2026-12-13T06:33:00Z",
-      "image": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F2b%2Fdbb4464f52403b%2F9d7e4a7e51c9bf4c-8640x5760.jpg"
+      "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+      "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-14T15:13:18Z",
+      "image": "https://image.cnbcfm.com/api/v1/image/108570204-1797262110018-gettyimages-1233378761-DET038.jpeg?v=1797267384&w=1920&h=1080"
     },
     {
-      "title": "Paul George shines for Celtics",
-      "url": "https://www.nba.com/news/takeaways-celtics-spurs-emirates-nba-cup-championship",
-      "source": "Heat.com",
-      "publishedAt": "2026-12-13T06:26:47Z",
-      "image": "https://cdn.nba.com/manage/2026/12/george-spurs-121126-1.jpg"
+      "title": "Nothing CEO on the Challenges of Building an AI Gadget People Might Actually Want to Use",
+      "url": "https://gizmodo.com/nothing-ear-note-ai-earbuds-carl-pei-interview-2000852247",
+      "source": "Gizmodo.com",
+      "publishedAt": "2026-12-14T15:10:38Z",
+      "image": "https://gizmodo.com/app/uploads/2026/12/Nothing-Carl-Pei-2-1200x675.jpg"
     },
     {
-      "title": "Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue",
-      "url": "http://www.hollywoodreporter.com/tv/tv-news/robert-de-niro-snl-method-acting-monologue-slayyyter-1236775477/",
-      "source": "Hollywood Reporter",
-      "publishedAt": "2026-12-13T06:17:54Z",
-      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-8.42.52-PM-e1797137035120.png?w=1440&h=810&crop=1"
-    },
-    {
-      "title": "S.F. woman fatally shot by off-duty federal officer identified as Lowell educator, mom of teens",
-      "url": "https://www.sfchronicle.com/bayarea/article/woman-killed-by-off-duty-customs-agent-identified-22578170.php",
-      "source": "San Francisco Chronicle",
-      "publishedAt": "2026-12-13T06:01:06Z",
-      "image": "https://s.hdnux.com/photos/01/70/14/66/31509940/3/rawImage.jpg"
+      "title": "Judge Orders Trump Administration to Keep Operating D.C. Golf Course",
+      "url": "https://www.wsj.com/us-news/law/judge-orders-trump-administration-to-keep-operating-d-c-golf-course-e63a6192",
+      "source": "The Wall Street Journal",
+      "publishedAt": "2026-12-14T14:41:00Z",
+      "image": null
     }
   ]
 }

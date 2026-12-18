@@ -1,41 +1,48 @@
 {
-  "updatedAt": "2026-12-17T11:02:56.058603+09:00",
+  "updatedAt": "2026-12-18T10:13:51.182278+09:00",
   "domestic": [],
   "world": [
     {
-      "title": "Men involved in the killing of a Florida college student who was camping will not face charges",
-      "url": "https://www.washingtonpost.com/nation/2026/12/15/men-involved-killing-florida-college-student-who-was-camping-will-not-face-charges/",
-      "source": "The Washington Post",
-      "publishedAt": "2026-12-16T00:34:00Z",
-      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/65IL6ORDK24KXAYYYCEN6XOZP4.JPG&w=1440"
+      "title": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H",
+      "url": "https://www.nature.com/articles/s41586-026-11438-y",
+      "source": "Nature.com",
+      "publishedAt": "2026-12-16T23:00:37Z",
+      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11438-y/MediaObjects/41586_2026_11438_Fig1_HTML.png"
     },
     {
-      "title": "Mike Johnson’s fitting farewell: 1 more chaotic day on the House floor",
-      "url": "https://www.politico.com/news/2026/12/15/mike-johnson-house-farewell-chaos-01213268",
-      "source": "Politico",
-      "publishedAt": "2026-12-15T23:50:00Z",
-      "image": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F7c%2F2b%2Fce6647ee4c1a9195f4a7aadf0662%2Fu-s-congress-94132.jpg"
+      "title": "CFP to forfeit Texas Tech, send Miami to quarterfinals if ineligible QB Thomas Castellanos plays",
+      "url": "https://www.cbssports.com/college-football/news/cfp-forfeit-texas-tech-miami-ineligible-thomas-castellanos/",
+      "source": "CBS Sports",
+      "publishedAt": "2026-12-16T22:59:00Z",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/16/fa954f5f-3933-41c1-a941-56b20e2ca22c/thumbnail/1200x675/d9b1f4ca7dcc5927652930f7dd7e073e/tommy-castellanos-1.jpg"
     },
     {
-      "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3RndzdqNGl0TC05X2ktbWsyZUlqdUhMMW1kd3pPVDREbXg2VnlrY1B5Uzh6NWlwN3NYYjhTcXVWNjFERVk1ZHVHc1dza3VqUEY5MC1kc2R2NG12NXNXZS1URlBoWGN1MXg1d0RHRjl5dndoNldUVnVlLTZFcXJqN2ZBYTNhQkhSTXl3MnBoYkhUM2gxNnN6V19PUzJPYWJEWTJLN3JR?oc=5",
-      "source": "Google News",
-      "publishedAt": "2026-12-15T23:04:00Z",
-      "image": null
+      "title": "Justice Department breached as part of AI-powered hacking wave",
+      "url": "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-16T21:58:51Z",
+      "image": "https://image.cnbcfm.com/api/v1/image/108550519-17945172422026-11-12t205340z_1943274483_rc2kmoapsktf_rtrmadp_0_usa-justice-fentanyl.jpeg?v=1796579812&w=1920&h=1080"
     },
     {
-      "title": "Avengers: Doomsday review – This is the worst film in Marvel history",
-      "url": "https://www.the-independent.com/arts-entertainment/films/reviews/avengers-doomsday-review-b3103296.html",
-      "source": "The-independent.com",
-      "publishedAt": "2026-12-15T23:00:00Z",
-      "image": "https://static.the-independent.com/2026/12/15/17/02/XFT2760_comp_ILM_v0008-1027.jpg?trim=0,2,0,0&width=1200&height=800&crop=1200:800"
+      "title": "Doomed Learjet plummeted over 50,000 feet per minute in horrifying Florida crash that killed 9: NTSB",
+      "url": "https://nypost.com/2026/12/16/us-news/learjet-fell-over-50000-feet-per-minute-in-florida-crash-that-killed-9/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-16T21:56:00Z",
+      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/COMP-2ERA27MA026-fig-3.jpg?quality=75&strip=all&w=1200"
     },
     {
-      "title": "BBC lawyers to question Trump under oath next month in defamation case",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
-      "source": "NPR",
-      "publishedAt": "2026-12-15T22:37:17Z",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4867x2738+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdc%2F4f%2F3709d86a4ee095d7a8eea1338a90%2Fgettyimages-1230452000.jpg"
+      "title": "Disney’s Marvel faces its own ‘doomsday’ as some critics pan latest ‘Avengers’",
+      "url": "https://www.nbcnews.com/pop-culture/movies/avengers-doomsday-critcs-pan-box-office-rcna615016",
+      "source": "NBC News",
+      "publishedAt": "2026-12-16T21:33:10Z",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261216-marvel-avengers-doomsday-thor-bf-1651-ed4a4a.jpg"
+    },
+    {
+      "title": "Brad Pitt and Angelina Jolie's Daughter Shiloh Makes First Public Statement",
+      "url": "https://variety.com/2026/film/news/brad-pitt-angelina-jolie-shiloh-public-statement-privacy-1236977149/",
+      "source": "Variety",
+      "publishedAt": "2026-12-16T21:29:00Z",
+      "image": "https://variety.com/wp-content/uploads/2026/12/AP21298315630678.jpg?w=1000&h=563&crop=1"
     }
   ]
 }

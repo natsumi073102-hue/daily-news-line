@@ -1,48 +1,41 @@
 {
-  "updatedAt": "2026-12-18T10:13:51.182278+09:00",
+  "updatedAt": "2026-12-19T10:01:33.981485+09:00",
   "domestic": [],
   "world": [
     {
-      "title": "Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H",
-      "url": "https://www.nature.com/articles/s41586-026-11438-y",
-      "source": "Nature.com",
-      "publishedAt": "2026-12-16T23:00:37Z",
-      "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11438-y/MediaObjects/41586_2026_11438_Fig1_HTML.png"
+      "title": "Stock Market Today: Nasdaq Jumps 4% on Tech Optimism",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ18wbzVZYkFvZGltTjN0eTRoMTlrclFwNVpIbUQ3SU5CcGkyeFM5MjA4ajgwYzRTX0J1YmVxNGM2RGd4ajllaVVyT2pSbmNLNnUxSHlMTGZtYnlVS2Vyb1hQVkRYT3Jia0xpckdGcDZObW54RVItRERBYzY0T3NCeUgxU19pNzA?oc=5",
+      "source": "Google News",
+      "publishedAt": "2026-12-17T22:16:00Z",
+      "image": null
     },
     {
-      "title": "CFP to forfeit Texas Tech, send Miami to quarterfinals if ineligible QB Thomas Castellanos plays",
-      "url": "https://www.cbssports.com/college-football/news/cfp-forfeit-texas-tech-miami-ineligible-thomas-castellanos/",
+      "title": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
+      "url": "https://apnews.com/article/census-immigration-migrant-population-trump-4d881d19441d48218e8a4be637051b55",
+      "source": "Associated Press",
+      "publishedAt": "2026-12-17T22:06:00Z",
+      "image": "https://dims.apnews.com/dims4/default/7b71564/2147483647/strip/true/crop/5952x3968+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F23%2F6d%2Fd5b5df63cbcb5c539e56adc7cf92%2F1d9a777de9cf4592bcf0d9852a437f4c"
+    },
+    {
+      "title": "Will Texas Tech start Thomas Castellanos? Live updates on QB's status vs. Miami in College Football Playoff",
+      "url": "https://www.cbssports.com/college-football/news/texas-tech-thomas-castellanos-cfp-eligibility-status-live-updates/live/",
       "source": "CBS Sports",
-      "publishedAt": "2026-12-16T22:59:00Z",
-      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/16/fa954f5f-3933-41c1-a941-56b20e2ca22c/thumbnail/1200x675/d9b1f4ca7dcc5927652930f7dd7e073e/tommy-castellanos-1.jpg"
+      "publishedAt": "2026-12-17T22:04:40Z",
+      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/17/92fb3efb-0947-48c2-94b6-5242d39cba2e/thumbnail/1200x675/ccc336a7980374d318f77e08a1253c3c/thomas-castellanos.png"
     },
     {
-      "title": "Justice Department breached as part of AI-powered hacking wave",
-      "url": "https://www.cnbc.com/2026/12/16/justice-department-breached-as-part-of-ai-powered-hacking-wave.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-16T21:58:51Z",
-      "image": "https://image.cnbcfm.com/api/v1/image/108550519-17945172422026-11-12t205340z_1943274483_rc2kmoapsktf_rtrmadp_0_usa-justice-fentanyl.jpeg?v=1796579812&w=1920&h=1080"
+      "title": "Google to let NYC schools opt out of AI search features under $1B settlement",
+      "url": "https://gothamist.com/news/google-to-let-nyc-schools-opt-out-of-ai-search-features-under-1-billion-settlement",
+      "source": "Gothamist",
+      "publishedAt": "2026-12-17T21:34:00Z",
+      "image": "https://api-prod.gothamist.com/images/362927/fill-1200x650|format-webp|webpquality-85/"
     },
     {
-      "title": "Doomed Learjet plummeted over 50,000 feet per minute in horrifying Florida crash that killed 9: NTSB",
-      "url": "https://nypost.com/2026/12/16/us-news/learjet-fell-over-50000-feet-per-minute-in-florida-crash-that-killed-9/",
-      "source": "New York Post",
-      "publishedAt": "2026-12-16T21:56:00Z",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/COMP-2ERA27MA026-fig-3.jpg?quality=75&strip=all&w=1200"
-    },
-    {
-      "title": "Disney’s Marvel faces its own ‘doomsday’ as some critics pan latest ‘Avengers’",
-      "url": "https://www.nbcnews.com/pop-culture/movies/avengers-doomsday-critcs-pan-box-office-rcna615016",
-      "source": "NBC News",
-      "publishedAt": "2026-12-16T21:33:10Z",
-      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261216-marvel-avengers-doomsday-thor-bf-1651-ed4a4a.jpg"
-    },
-    {
-      "title": "Brad Pitt and Angelina Jolie's Daughter Shiloh Makes First Public Statement",
-      "url": "https://variety.com/2026/film/news/brad-pitt-angelina-jolie-shiloh-public-statement-privacy-1236977149/",
-      "source": "Variety",
-      "publishedAt": "2026-12-16T21:29:00Z",
-      "image": "https://variety.com/wp-content/uploads/2026/12/AP21298315630678.jpg?w=1000&h=563&crop=1"
+      "title": "Micron stock falls despite handily topping estimates amid high expectations",
+      "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-17T21:21:03Z",
+      "image": "https://s.yimg.com/lo/mysterio/api/5bd87143b775d91ee622b3daf8a6d1cbc29628cd25c1321df9f18f1c5867c49d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F16a40404-6a52-4589-93bb-70eb0bd8f9ca_1ceb6648a97b7dd54e485f3fa67401e806efb19deb0dd3bffbc44934dfc3f0ed.jpg"
     }
   ]
 }

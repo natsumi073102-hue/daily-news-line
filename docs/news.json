@@ -1,41 +1,48 @@
 {
-  "updatedAt": "2026-12-19T10:01:33.981485+09:00",
+  "updatedAt": "2026-12-20T09:29:42.829254+09:00",
   "domestic": [],
   "world": [
     {
-      "title": "Stock Market Today: Nasdaq Jumps 4% on Tech Optimism",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ18wbzVZYkFvZGltTjN0eTRoMTlrclFwNVpIbUQ3SU5CcGkyeFM5MjA4ajgwYzRTX0J1YmVxNGM2RGd4ajllaVVyT2pSbmNLNnUxSHlMTGZtYnlVS2Vyb1hQVkRYT3Jia0xpckdGcDZObW54RVItRERBYzY0T3NCeUgxU19pNzA?oc=5",
+      "title": "Federal judge sentences Luigi Mangione to 35 years in prison",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEVmelF5S3dncUZ3cDFoUFlIOXZFb2xqd1FmdU1NbHJRYVBLUl8tT0M0UTFtcl9IdnFJUW1LaVloVlgwRHNzaFJzd1J6Yndha3FTbVBPaHh4TEZDTzBmT2c2dTN2bmY5Y1R0dVVUZXE0RDUxTnNIcDd3Z2xONGw0cDFxdjRuTWdIQ3pkdWRseUlxTmQtWWJ0WjZvQQ?oc=5",
       "source": "Google News",
-      "publishedAt": "2026-12-17T22:16:00Z",
+      "publishedAt": "2026-12-18T21:37:49Z",
       "image": null
     },
     {
-      "title": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
-      "url": "https://apnews.com/article/census-immigration-migrant-population-trump-4d881d19441d48218e8a4be637051b55",
-      "source": "Associated Press",
-      "publishedAt": "2026-12-17T22:06:00Z",
-      "image": "https://dims.apnews.com/dims4/default/7b71564/2147483647/strip/true/crop/5952x3968+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F23%2F6d%2Fd5b5df63cbcb5c539e56adc7cf92%2F1d9a777de9cf4592bcf0d9852a437f4c"
+      "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound: Live updates",
+      "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-18T21:27:00Z",
+      "image": "https://image.cnbcfm.com/api/v1/image/108572265-17974387882026-12-16t163033z_1207300322_rc219pay2uiv_rtrmadp_0_usa-stocks.jpeg?v=1797438849&w=1920&h=1080"
     },
     {
-      "title": "Will Texas Tech start Thomas Castellanos? Live updates on QB's status vs. Miami in College Football Playoff",
-      "url": "https://www.cbssports.com/college-football/news/texas-tech-thomas-castellanos-cfp-eligibility-status-live-updates/live/",
-      "source": "CBS Sports",
-      "publishedAt": "2026-12-17T22:04:40Z",
-      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/17/92fb3efb-0947-48c2-94b6-5242d39cba2e/thumbnail/1200x675/ccc336a7980374d318f77e08a1253c3c/thomas-castellanos.png"
+      "title": "NCAA files emergency appeal to keep Texas Tech QB Thomas Castellanos from playing",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ncaa-files-emergency-appeal-to-keep-texas-tech-qb-thomas-castellanos-from-playing",
+      "source": "NBCSports.com",
+      "publishedAt": "2026-12-18T20:48:12Z",
+      "image": "https://nbcsports.brightspotcdn.com/dims4/default/eda4a88/2147483647/strip/true/crop/3744x2106+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2F6b%2F4764d0724ac39467b3553b2c9189%2F2307685874.jpg"
     },
     {
-      "title": "Google to let NYC schools opt out of AI search features under $1B settlement",
-      "url": "https://gothamist.com/news/google-to-let-nyc-schools-opt-out-of-ai-search-features-under-1-billion-settlement",
-      "source": "Gothamist",
-      "publishedAt": "2026-12-17T21:34:00Z",
-      "image": "https://api-prod.gothamist.com/images/362927/fill-1200x650|format-webp|webpquality-85/"
+      "title": "The holidays are here and so are flu and Covid",
+      "url": "https://www.nbcnews.com/health/cold-and-flu/holiday-season-flu-covid-spreading-rcna615366",
+      "source": "NBC News",
+      "publishedAt": "2026-12-18T20:12:57Z",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261218-flu-vaccine-ew-1152a-1e52c0.jpg"
     },
     {
-      "title": "Micron stock falls despite handily topping estimates amid high expectations",
-      "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-17T21:21:03Z",
-      "image": "https://s.yimg.com/lo/mysterio/api/5bd87143b775d91ee622b3daf8a6d1cbc29628cd25c1321df9f18f1c5867c49d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F16a40404-6a52-4589-93bb-70eb0bd8f9ca_1ceb6648a97b7dd54e485f3fa67401e806efb19deb0dd3bffbc44934dfc3f0ed.jpg"
+      "title": "A NATO Country's Defense Minister Says Moscow Has 'Begun Preparations For a Possible Attack Against NATO'",
+      "url": "https://www.ibtimes.com/estonia-defense-minister-russia-potential-nato-attack-3811087",
+      "source": "International Business Times",
+      "publishedAt": "2026-12-18T20:08:33Z",
+      "image": "https://d.ibtimes.com/en/full/4636381/putin.png"
+    },
+    {
+      "title": "Former ‘Scrubs’ Writer Eric Weinberg Found Guilty of Rape and Sexual Assault",
+      "url": "http://www.hollywoodreporter.com/news/general-news/ex-scrubs-writer-eric-weinberg-guilty-rape-trial-1236773130/",
+      "source": "Hollywood Reporter",
+      "publishedAt": "2026-12-18T20:05:55Z",
+      "image": "https://www.hollywoodreporter.com/wp-content/uploads/2022/11/GettyImages-1244222691-EMBED-2022.jpg?w=1000&h=665&crop=1"
     }
   ]
 }

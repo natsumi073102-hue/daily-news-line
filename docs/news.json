@@ -1,48 +1,34 @@
 {
-  "updatedAt": "2026-12-22T12:01:06.651655+09:00",
+  "updatedAt": "2026-12-23T10:57:39.366572+09:00",
   "domestic": [],
   "world": [
     {
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-21T01:20:00Z",
-      "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080"
-    },
-    {
-      "title": "Steelers players air frustrations with game planning and culture after tying Ravens",
-      "url": "https://www.post-gazette.com/sports/steelers/jaylen-warren-culture-mike-mccarthy-FCQRKJOXANHKJPG5Y6PWCOA3VM/",
-      "source": "Pittsburgh Post-Gazette",
-      "publishedAt": "2026-12-21T01:14:00Z",
-      "image": "https://www.post-gazette.com/resizer/v2/TNER6YJC4ZB3HPLZZC72XYN3OE.jpg?auth=e48cc62502a336a5d3b40bf9cc6e02ae9b880ad364559a64f885aa02a28c6243&width=1280&height=720&smart=true&quality=85"
-    },
-    {
-      "title": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent",
-      "url": "https://apnews.com/article/new-york-pregnant-patients-b1062283ed0534ae464c76c139d74a30",
+      "title": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, not granted parole",
+      "url": "https://apnews.com/article/franke-hildebrandt-youtube-utah-mormon-child-abuse-7ffc195baf7af927526164e5815cf1cf",
       "source": "Associated Press",
-      "publishedAt": "2026-12-21T01:13:00Z",
-      "image": "https://dims.apnews.com/dims4/default/41953c2/2147483647/strip/true/crop/2000x1332+0+0/resize/1200x799!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F8d%2Fdb%2Fafcdc3b28627e05ccae33ee154f6%2Fb6b6aa06c70045a2921ceb98c3e275db"
+      "publishedAt": "2026-12-21T23:06:00Z",
+      "image": "https://dims.apnews.com/dims4/default/581d5ad/2147483647/strip/true/crop/4000x2667+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F27%2F0b%2F4ca18fee43399f19e4b02a50d4d3%2F49a9dfa67c984069ac162f856270dcb8"
     },
     {
-      "title": "Bo Nix delivers again late in fourth quarter, Broncos beat Raiders 31-30",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-delivers-again-late-in-fourth-quarter-broncos-beat-raiders-31-30",
-      "source": "NBCSports.com",
-      "publishedAt": "2026-12-21T00:43:58Z",
-      "image": "https://nbcsports.brightspotcdn.com/dims4/default/f51ecf2/2147483647/strip/true/crop/3459x1946+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc1%2Fa6%2F3044b2ea4982bc5b8c07f93172cc%2F2026-12-20t193243z-1504966106-mt1usatoday30636896-rtrmadp-3-nfl-denver-broncos-at-las-vegas-raiders.jpg"
+      "title": "‘Sopranos’ star dead by suicide at 79 years old",
+      "url": "https://www.al.com/life/2026/12/sopranos-star-dead-by-suicide-at-79-years-old.html",
+      "source": "AL.com",
+      "publishedAt": "2026-12-21T23:04:00Z",
+      "image": null
     },
     {
-      "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense",
-      "url": "https://apnews.com/article/satya-nadella-microsoft-ai-criticism-44c3bf347f455001c8d15725333e6984",
+      "title": "Lauren Boebert Launches Cameo Within Minutes Of Resigning House Seat",
+      "url": "https://www.forbes.com/sites/conormurray/2026/12/21/lauren-boebert-abruptly-resigns-from-congress-and-launches-cameo-account/",
+      "source": "Forbes",
+      "publishedAt": "2026-12-21T22:41:18Z",
+      "image": null
+    },
+    {
+      "title": "UK man gets life sentence for drugging, raping wife and advertising her for sex with others",
+      "url": "https://apnews.com/article/joanne-young-drug-rape-philip-sentence-9d716f98d2a652986fb667d054e9fc7a",
       "source": "Associated Press",
-      "publishedAt": "2026-12-21T00:13:13Z",
-      "image": "https://dims.apnews.com/dims4/default/c203a0a/2147483647/strip/true/crop/7035x4690+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F78%2F7a%2Fe10acc522719b50f3cd915d6fbca%2F189aed703e4e439bb3298645a8541855"
-    },
-    {
-      "title": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie with",
-      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
-      "source": "CBS Sports",
-      "publishedAt": "2026-12-21T00:01:41Z",
-      "image": "https://sportshub.cbsistatic.com/i/r/2026/12/20/35cda02c-514e-49a0-916e-e75966e7d367/thumbnail/1200x675/cfdd61a06d127e1f24044e2252aa3edb/panthers-bengals.jpg"
+      "publishedAt": "2026-12-21T22:29:00Z",
+      "image": "https://dims.apnews.com/dims4/default/bf0c9f6/2147483647/strip/true/crop/4000x5212+0+0/resize/1200x1564!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe9%2Faf%2F475265e1c285f3d9534042c3a083%2Ff396147dfff64f9cbd7f1294bb051183"
     }
   ]
 }

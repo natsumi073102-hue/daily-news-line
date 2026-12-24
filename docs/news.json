@@ -1,34 +1,41 @@
 {
-  "updatedAt": "2026-12-23T10:57:39.366572+09:00",
+  "updatedAt": "2026-12-24T11:15:28.768675+09:00",
   "domestic": [],
   "world": [
     {
-      "title": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, not granted parole",
-      "url": "https://apnews.com/article/franke-hildebrandt-youtube-utah-mormon-child-abuse-7ffc195baf7af927526164e5815cf1cf",
-      "source": "Associated Press",
-      "publishedAt": "2026-12-21T23:06:00Z",
-      "image": "https://dims.apnews.com/dims4/default/581d5ad/2147483647/strip/true/crop/4000x2667+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F27%2F0b%2F4ca18fee43399f19e4b02a50d4d3%2F49a9dfa67c984069ac162f856270dcb8"
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-22T23:14:44Z",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg"
     },
     {
-      "title": "‘Sopranos’ star dead by suicide at 79 years old",
-      "url": "https://www.al.com/life/2026/12/sopranos-star-dead-by-suicide-at-79-years-old.html",
-      "source": "AL.com",
-      "publishedAt": "2026-12-21T23:04:00Z",
+      "title": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
+      "url": "https://apnews.com/article/asml-match-act-china-chips-nvidia-semiconductor-ba1fe950c5155986810fb0067e1c94e3",
+      "source": "Associated Press",
+      "publishedAt": "2026-12-22T23:02:00Z",
+      "image": "https://dims.apnews.com/dims4/default/a3cb39f/2147483647/strip/true/crop/8640x5760+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F94%2F49%2F58aa61c383efdfee49f1b5097720%2Ff2c24f3d55804f1488524d93b174b6e6"
+    },
+    {
+      "title": "Bucks fire GM Horst in wake of suspension over Trent deal",
+      "url": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal",
+      "source": "ESPN",
+      "publishedAt": "2026-12-22T22:58:00Z",
+      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0125%2Fr1282026_1296x729_16%2D9.jpg"
+    },
+    {
+      "title": "Bam Margera arrested in Florida",
+      "url": "https://ktla.com/entertainment/bam-margera-arrested-in-florida/",
+      "source": "KTLA Los Angeles",
+      "publishedAt": "2026-12-22T22:15:06Z",
       "image": null
     },
     {
-      "title": "Lauren Boebert Launches Cameo Within Minutes Of Resigning House Seat",
-      "url": "https://www.forbes.com/sites/conormurray/2026/12/21/lauren-boebert-abruptly-resigns-from-congress-and-launches-cameo-account/",
-      "source": "Forbes",
-      "publishedAt": "2026-12-21T22:41:18Z",
-      "image": null
-    },
-    {
-      "title": "UK man gets life sentence for drugging, raping wife and advertising her for sex with others",
-      "url": "https://apnews.com/article/joanne-young-drug-rape-philip-sentence-9d716f98d2a652986fb667d054e9fc7a",
-      "source": "Associated Press",
-      "publishedAt": "2026-12-21T22:29:00Z",
-      "image": "https://dims.apnews.com/dims4/default/bf0c9f6/2147483647/strip/true/crop/4000x5212+0+0/resize/1200x1564!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe9%2Faf%2F475265e1c285f3d9534042c3a083%2Ff396147dfff64f9cbd7f1294bb051183"
+      "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
+      "url": "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
+      "source": "Fox News",
+      "publishedAt": "2026-12-22T21:35:53Z",
+      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/birds-eye-view-serbia-explosion.jpg"
     }
   ]
 }

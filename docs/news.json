@@ -1,41 +1,41 @@
 {
-  "updatedAt": "2026-12-24T11:15:28.768675+09:00",
+  "updatedAt": "2026-12-25T11:10:55.228400+09:00",
   "domestic": [],
   "world": [
     {
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-22T23:14:44Z",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg"
-    },
-    {
-      "title": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
-      "url": "https://apnews.com/article/asml-match-act-china-chips-nvidia-semiconductor-ba1fe950c5155986810fb0067e1c94e3",
-      "source": "Associated Press",
-      "publishedAt": "2026-12-22T23:02:00Z",
-      "image": "https://dims.apnews.com/dims4/default/a3cb39f/2147483647/strip/true/crop/8640x5760+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F94%2F49%2F58aa61c383efdfee49f1b5097720%2Ff2c24f3d55804f1488524d93b174b6e6"
-    },
-    {
-      "title": "Bucks fire GM Horst in wake of suspension over Trent deal",
-      "url": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal",
+      "title": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye",
+      "url": "https://www.espn.com/soccer/story/_/id/50869878/sophia-wilson-leaving-portland-thorns",
       "source": "ESPN",
-      "publishedAt": "2026-12-22T22:58:00Z",
-      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2024%2F0125%2Fr1282026_1296x729_16%2D9.jpg"
+      "publishedAt": "2026-12-24T01:03:00Z",
+      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1224%2Fr1763804_1296x729_16%2D9.jpg"
     },
     {
-      "title": "Bam Margera arrested in Florida",
-      "url": "https://ktla.com/entertainment/bam-margera-arrested-in-florida/",
-      "source": "KTLA Los Angeles",
-      "publishedAt": "2026-12-22T22:15:06Z",
-      "image": null
+      "title": "US, China agree to extend trade truce for another 6 months, Trump says",
+      "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html",
+      "source": "Yahoo Entertainment",
+      "publishedAt": "2026-12-23T22:48:01Z",
+      "image": "https://s.yimg.com/lo/mysterio/api/bd8cf9bf175a3876f8622579616b294141c647244e9517977c270034949d55cb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F48bd34b4-84e4-442a-9365-8744c881749f"
     },
     {
-      "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
-      "url": "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
-      "source": "Fox News",
-      "publishedAt": "2026-12-22T21:35:53Z",
-      "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/birds-eye-view-serbia-explosion.jpg"
+      "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+      "url": "https://apnews.com/article/snow-rain-tornado-texas-weather-christmas-travel-b6f5cac849e1807df84455ea1d38fcf4",
+      "source": "Associated Press",
+      "publishedAt": "2026-12-23T22:18:00Z",
+      "image": "https://dims.apnews.com/dims4/default/32b4fee/2147483647/strip/true/crop/4842x3228+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F82%2F09%2F4073280a5d702c030420b705bdac%2Fe367ad91fc4543b7a5ca7cbaf836fe03"
+    },
+    {
+      "title": "Meryl Streep On 'Bridges Of Madison County' Co-Star Clint Eastwood",
+      "url": "http://deadline.com/2026/12/meryl-streep-clint-eastwood-tribute-bridges-of-madison-county-1237257618/",
+      "source": "Deadline",
+      "publishedAt": "2026-12-23T21:45:00Z",
+      "image": "https://deadline.com/wp-content/uploads/2026/04/M8DBROF_EC012.jpg?w=1024"
+    },
+    {
+      "title": "Is Trump planning to invade Cuba? What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-23T21:43:12Z",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b259ed8-1797627608.jpg?resize=1920%2C1440"
     }
   ]
 }

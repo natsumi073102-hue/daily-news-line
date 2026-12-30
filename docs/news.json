@@ -1,41 +1,48 @@
 {
-  "updatedAt": "2026-12-29T13:07:40.164029+09:00",
+  "updatedAt": "2026-12-30T11:26:53.805029+09:00",
   "domestic": [],
   "world": [
     {
-      "title": "Chiefs 20-9 49ers (Dec 27, 2026) Game Recap",
-      "url": "https://www.espn.com/nfl/recap?gameId\\\\u003d401873153",
-      "source": "ESPN",
-      "publishedAt": "2026-12-28T00:33:45Z",
+      "title": "Putin tells Finland’s president a malfunction sent missile into Finnish territory",
+      "url": "https://www.washingtonpost.com/world/2026/12/28/putin-tells-finlands-president-malfunction-sent-missile-into-finnish-territory/",
+      "source": "The Washington Post",
+      "publishedAt": "2026-12-29T00:22:05Z",
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2F473C2Y2LEOUXZ7UD4574HSNVTQ_size-normalized.jpg&w=1200"
+    },
+    {
+      "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+      "url": "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id\\\\u003d139219725",
+      "source": "Abcnews.com",
+      "publishedAt": "2026-12-28T23:37:49Z",
       "image": null
     },
     {
-      "title": "Steelers' Howard throws 4 INTs, gets benched for Drew Allar in ugly home loss to Panthers",
-      "url": "https://sports.yahoo.com/nfl/live/steelers-panthers-score-live-updates-highlights-stats-week-16-will-howard-164700973.html",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-28T00:17:00Z",
-      "image": "https://s.yimg.com/lo/mysterio/api/fb33e80c164dd56a2c7c36d5103fdc78d09be3a487cf42c4bf3e1d2756cba0d5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F631a6558-c747-449c-a5d8-58f35d676d05"
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq close lower as bill to curb chip exports weighs on tech stocks; strikes on Cuba add to geopolitical risks.",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-and-nasdaq-poised-for-weaker-start-in-last-trading-week-of-2027",
+      "source": "MarketWatch",
+      "publishedAt": "2026-12-28T23:05:00Z",
+      "image": "https://images.mktw.net/im-39286769/social"
     },
     {
-      "title": "Jaguars vs Cowboys Anytime Touchdown Props: Ryan Flournoy, Brenton Strange, More",
-      "url": "https://www.actionnetwork.com/nfl/jaguars-vs-cowboys-anytime-touchdown-props-for-nfl-sunday-night-football",
-      "source": "The Action Network",
-      "publishedAt": "2026-12-27T23:20:00Z",
-      "image": "https://images.actionnetwork.com/blog/2026/12/rf.jpg"
+      "title": "Zac Brown’s ex-wife has savage response to Kendra Scott divorce announcement",
+      "url": "https://pagesix.com/2026/12/28/entertainment/zac-browns-ex-wife-has-savage-response-to-kendra-scott-divorce-announcement/",
+      "source": "Page Six",
+      "publishedAt": "2026-12-28T22:58:00Z",
+      "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153220126.jpg?quality=75&strip=all&w=1200"
     },
     {
-      "title": "Gmail to Lose Two Features in January",
-      "url": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/",
-      "source": "MacRumors",
-      "publishedAt": "2026-12-27T22:00:00Z",
-      "image": "https://images.macrumors.com/t/1KYHoSL0Zrr97mP8pkwouUTC7og=/2240x/article-new/2026/12/gmail.png"
+      "title": "Strained history of U.S.-Cuba relations driven by fear of foreign influence",
+      "url": "https://www.cbsnews.com/news/u-s-cuba-relations/",
+      "source": "CBS News",
+      "publishedAt": "2026-12-28T22:42:00Z",
+      "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/d1c171ba-a57f-49b9-bc0f-568eff59c274/thumbnail/1200x630g2/7e5769ea5156ac8f104c08118d538eba/gettyimages-2311013006.jpg"
     },
     {
-      "title": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries",
-      "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/",
-      "source": "MacRumors",
-      "publishedAt": "2026-12-27T21:24:00Z",
-      "image": "https://images.macrumors.com/t/tmrvvR28gvbRXum6SxmipMJWjrw=/2500x/article-new/2026/12/iPhone-20-Pro-Nearly-Edge-to-Edge-Feature.jpg"
+      "title": "1 dead after Stockton-area Sikh temple shooting that also injured 5 men",
+      "url": "https://www.kcra.com/article/french-camp-sikh-temple-mass-shooting-man-dead/74805861",
+      "source": "KCRA Sacramento",
+      "publishedAt": "2026-12-28T22:07:00Z",
+      "image": "https://kubrick.htvapps.com/vidthumb/5ef55472-bda5-4d81-8145-35713efe581b/914df473-dc8a-4ef7-a64e-47b4f514ceaf.jpg?crop=0.771xw%3A0.769xh%3B0.0927xw%2C0&resize=1200%3A*"
     }
   ]
 }
